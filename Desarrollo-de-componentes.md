@@ -10,7 +10,13 @@ A continuación se presenta una tabla con los correspondientes identificadores y
 
 | NOMBRE | ETIQUETA |
 | :---: | :---: |
-| Funcionalidad de Usuario | MU-XX |
+| Mockups | MU-XX |
+| Funcionalidad de Usuario | FU-XX |
+| Funcionalidad de Administrador | FA-XX |
+| Funcionalidad de Comunicación | FC-XX |
+| Funcionalidad de Estudios | FE-XX |
+| Funcionalidad de Infraestructuras | FI-XX |
+| Funcionalidad de Delegado | FD-XX |
 
 </div>
 
