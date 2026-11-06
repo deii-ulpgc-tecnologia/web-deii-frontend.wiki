@@ -17,6 +17,7 @@ A continuación se presenta una tabla con los correspondientes identificadores y
 | Funcionalidad de Estudios | FE-XX |
 | Funcionalidad de Infraestructuras | FI-XX |
 | Funcionalidad de Delegado | FD-XX |
+| Historia Técnica | HT-XX |
 
 </div>
 
