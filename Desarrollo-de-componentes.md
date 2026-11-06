@@ -24,7 +24,7 @@ A continuación se presenta una tabla con los correspondientes identificadores y
 Realizaremos un ejemplo con el header de la página, aunque sea simple es para hacerse una idea de la estructura.
 
 | Historia de Usuario MU-01 |
-| :---: |
+| :--- |
 | Descripción<br>Como Desarrollador<br>Quiero Poder ver de forma visual los elementos del navbar así como una visión especial para los usuarios delegados<br>Para Poder implementar correctamente la navegación de la página web |
 
 
