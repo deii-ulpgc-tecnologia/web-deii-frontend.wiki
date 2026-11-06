@@ -25,7 +25,7 @@ Realizaremos un ejemplo con el header de la página, aunque sea simple es para h
 
 | Historia de Usuario MU-01 |
 | :--- |
-| Descripción:<br>**Como** Desarrollador<br>**Quiero** Poder ver de forma visual los elementos del navbar así como una visión especial para los usuarios delegados<br>**Para** Poder implementar correctamente la navegación de la página web |
+| Descripción:<br>**Como** Desarrollador<br>**Quiero** Poder ver de forma visual los elementos del navbar así como una visión especial para los usuarios delegados<br>**Para** Poder implementar correctamente la navegación de la página web<br>Validaciones:<br>**Desarrollo normal de la vista de un usuario promedio**<br>**Dado** Un usuario<br>**Cuando** Mira el navbar<br>**Entonces** Verá de forma visual las páginas de "Inicio", "Estudios" y "Documentación"<br>**Desarrollo normal de la vista de un usuario delegado**<br>**Dado** Un delegado autentificado<br>**Cuando** Mira el navbar<br>**Entonces** Veré de forma visual las páginas de "Inicio", "Estudios", "Documentación" y "Zona delegación" |
 
 
 
