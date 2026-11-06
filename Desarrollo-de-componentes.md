@@ -21,6 +21,14 @@ A continuación se presenta una tabla con los correspondientes identificadores y
 
 </div>
 
+Realizaremos un ejemplo con el header de la página, aunque sea simple es para hacerse una idea de la estructura.
+
+| Historia de Usuario |
+| :---: |
+| Identificador: MU-01 | Nombre: Header |
+| Prioridad: 5 | Estimación: 30 min |
+| Descripción |
+
 
 
 </div>
