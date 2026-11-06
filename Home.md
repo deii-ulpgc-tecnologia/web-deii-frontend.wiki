@@ -1,4 +1,5 @@
 <div align="justify">
+
 # Bienvenida a la Wiki de web-deii-frontend
 
 Este proyecto plantea una página web que sirva como herramienta de apoyo para los estudiantes y miembros de la delegación en diferentes áreas relacionadas a sus tareas específicas. Entre ellas se realizaran clases particulares, noticias, apuntes, documentación y un área privada orientada a los delegados.
