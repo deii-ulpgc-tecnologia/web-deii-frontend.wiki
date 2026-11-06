@@ -8,8 +8,8 @@ A continuación se presenta una tabla con los correspondientes identificadores y
 
 <div align="center">
 
-NOMBRE | ETIQUETA
-Funcionalidad de Usuario | MU-XX
+| NOMBRE | ETIQUETA |
+| Funcionalidad de Usuario | MU-XX |
 
 </div>
 
