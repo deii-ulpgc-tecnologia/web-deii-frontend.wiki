@@ -8,7 +8,7 @@ Este proyecto plantea una página web que sirva como herramienta de apoyo para l
 Documentación necesaria para entender el desarrollo del proyecto.
 
 ## 📚 Secciones de la documentación
-- [[Arquitectura]] - Estructura de carpetas y diseño general del código. (A completar)
+- [[Arquitectura]] - Estructura de carpetas y diseño general del código.
 - [[Guia-de-Desarrollo]] - Cómo levantar el entorno local y dependencias. (A completar)
 - [[Desarrollo de componentes]] - Documentación de componentes.
 
